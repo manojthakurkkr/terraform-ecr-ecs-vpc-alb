@@ -1,8 +1,9 @@
+# Terraform
 .terraform/
-*.tfstate 
-*.tfstate.* 
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
 *.tfvars
-*.tfvars.*
-.terraform.tfstate.lock.info
-.terraformrc
-terraform.rc
+.terraform.lock.hcl
